@@ -1,0 +1,162 @@
+[
+  {
+    "id": "1",
+    "title": "PlayerUnknown's Battlegrounds: PUBG Mobile",
+    "coverPhoto": "https://i.ibb.co/dsmFHmFf/G1.jpg",
+    "category": "FPS",
+    "downloadLink": "https://i.ibb.co/dsmFHmFf/G1.jpg",
+    "description": "PUBG Mobile is a fast-paced battle royale game where players fight for survival, strategy, and victory on dynamic maps.",
+    "ratings": "4.5",
+    "developer": "Krafton"
+  },
+  {
+    "id": "2",
+    "title": "Call of Duty: Mobile",
+    "coverPhoto": "https://i.ibb.co/s71361t/G2.jpg",
+    "category": "FPS",
+    "downloadLink": "https://www.callofduty.com/mobile",
+    "description": "Call of Duty Mobile is an action-packed FPS game featuring multiplayer battles, battle royale modes, and exciting combat missions.",
+    "ratings": "4.6",
+    "developer": "Activision"
+  },
+  {
+    "id": "3",
+    "title": "Free Fire",
+    "coverPhoto": "https://i.ibb.co/d4bGxrkn/G3.jpg",
+    "category": "Battle Royale",
+    "downloadLink": "https://ff.garena.com/",
+    "description": "Free Fire is a popular battle royale game where players compete against each other to become the last survivor.",
+    "ratings": "4.4",
+    "developer": "Garena"
+  },
+  {
+    "id": "4",
+    "title": "Fortnite",
+    "coverPhoto": "https://i.ibb.co/m5Vnsfrw/G4.jpg",
+    "category": "Battle Royale",
+    "downloadLink": "https://www.fortnite.com/",
+    "description": "Fortnite is an exciting battle royale game where players build structures, collect weapons, and fight to achieve victory.",
+    "ratings": "4.7",
+    "developer": "Epic Games"
+  },
+  {
+    "id": "5",
+    "title": "Minecraft",
+    "coverPhoto": "https://i.ibb.co/Ps5Xp0Vh/G5.jpg",
+    "category": "Sandbox",
+    "downloadLink": "https://www.minecraft.net/",
+    "description": "Minecraft is a sandbox adventure game where players explore worlds, collect resources, build structures, and survive.",
+    "ratings": "4.8",
+    "developer": "Mojang Studios"
+  },
+  {
+    "id": "6",
+    "title": "Genshin Impact",
+    "coverPhoto": "https://i.ibb.co/S427LFGH/G6.jpg",
+    "category": "RPG",
+    "downloadLink": "https://genshin.hoyoverse.com/",
+    "description": "Genshin Impact is an open-world action RPG featuring magical abilities, beautiful landscapes, and exciting adventures.",
+    "ratings": "4.7",
+    "developer": "HoYoverse"
+  },
+  {
+    "id": "7",
+    "title": "Clash of Clans",
+    "coverPhoto": "https://i.ibb.co/kVzm2Hs0/G7.jpg",
+    "category": "Strategy",
+    "downloadLink": "https://supercell.com/en/games/clashofclans/",
+    "description": "Clash of Clans is a strategy game where players build villages, train armies, and battle against other players.",
+    "ratings": "4.5",
+    "developer": "Supercell"
+  },
+  {
+    "id": "8",
+    "title": "Clash Royale",
+    "coverPhoto": "https://i.ibb.co/rYWXhmx/G8.jpg",
+    "category": "Strategy",
+    "downloadLink": "https://supercell.com/en/games/clashroyale/",
+    "description": "Clash Royale is a real-time strategy game combining card collection, tower defense, and multiplayer battles.",
+    "ratings": "4.5",
+    "developer": "Supercell"
+  },
+  {
+    "id": "9",
+    "title": "Among Us",
+    "coverPhoto": "https://i.ibb.co/RGj94jvH/G9.jpg",
+    "category": "Party",
+    "downloadLink": "https://www.innersloth.com/games/among-us/",
+    "description": "Among Us is a multiplayer social deduction game where players work together while identifying hidden impostors.",
+    "ratings": "4.3",
+    "developer": "Innersloth"
+  },
+  {
+    "id": "10",
+    "title": "Asphalt 9: Legends",
+    "coverPhoto": "https://i.ibb.co/qYDwtGQL/G10.jpg",
+    "category": "Racing",
+    "downloadLink": "https://asphaltlegends.com/",
+    "description": "Asphalt Legends is an exciting racing game featuring high-performance cars, stunning tracks, and competitive races.",
+    "ratings": "4.6",
+    "developer": "Gameloft"
+  },
+  {
+    "id": "11",
+    "title": "Subway Surfers",
+    "coverPhoto": "https://i.ibb.co/Gv064trx/G11.jpg",
+    "category": "Arcade",
+    "downloadLink": "https://sybogames.com/",
+    "description": "Subway Surfers is an endless runner game where players dodge trains, collect coins, and escape from the inspector.",
+    "ratings": "4.5",
+    "developer": "SYBO Games"
+  },
+  {
+    "id": "12",
+    "title": "Roblox",
+    "coverPhoto": "https://i.ibb.co/8grVVVqs/G12.jpg",
+    "category": "Sandbox",
+    "downloadLink": "https://www.roblox.com/",
+    "description": "Roblox is an online gaming platform where players can explore millions of user-created games and experiences.",
+    "ratings": "4.6",
+    "developer": "Roblox Corporation"
+  },
+  {
+    "id": "13",
+    "title": "Mobile Legends: Bang Bang",
+    "coverPhoto": "https://i.ibb.co/Jwj9DM6N/G13.jpg",
+    "category": "MOBA",
+    "downloadLink": "https://www.mobilelegends.com/",
+    "description": "Mobile Legends is a multiplayer online battle arena game where teams compete using unique heroes and strategies.",
+    "ratings": "4.5",
+    "developer": "Moonton"
+  },
+  {
+    "id": "14",
+    "title": "League of Legends",
+    "coverPhoto": "https://i.ibb.co/cS1fVdNj/G14.jpg",
+    "category": "MOBA",
+    "downloadLink": "https://www.leagueoflegends.com/",
+    "description": "League of Legends is a competitive MOBA game where players work in teams to destroy the enemy base.",
+    "ratings": "4.6",
+    "developer": "Riot Games"
+  },
+  {
+    "id": "15",
+    "title": "Valorant",
+    "coverPhoto": "https://i.ibb.co/mCSy0PGf/G15.jpg",
+    "category": "FPS",
+    "downloadLink": "https://playvalorant.com/",
+    "description": "Valorant is a tactical FPS game featuring unique agents, strategic abilities, and competitive five-versus-five matches.",
+    "ratings": "4.7",
+    "developer": "Riot Games"
+  },
+  {
+    "id": "16",
+    "title": "EA SPORTS FC Mobile",
+    "coverPhoto": "https://i.ibb.co/BKK35rKj/G16.jpg",
+    "category": "Sports",
+    "downloadLink": "https://www.ea.com/games/ea-sports-fc/fc-mobile",
+    "description": "EA SPORTS FC Mobile is a football simulation game where players build teams, compete in matches, and manage football stars.",
+    "ratings": "4.5",
+    "developer": "EA Sports"
+  }
+]
